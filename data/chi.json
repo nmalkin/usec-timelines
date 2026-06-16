@@ -56,6 +56,33 @@
                     ]
                 }
             ]
+        },
+        {
+            "year": 2027,
+            "website": "https://chi2027.acm.org/",
+            "cycles": [
+                {
+                    "name": "Papers",
+                    "dates": [
+                        {
+                            "date": "2026-09-10",
+                            "description": "Full Paper Submission Deadline"
+                        },
+                        {
+                            "date": "2026-11-05",
+                            "description": "Reviews Released"
+                        },
+                        {
+                            "date": "2026-12-03",
+                            "description": "Resubmission Due"
+                        },
+                        {
+                            "date": "2026-12-17",
+                            "description": "Author Notification"
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
