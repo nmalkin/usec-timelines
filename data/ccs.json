@@ -130,6 +130,70 @@
                     ]
                 }
             ]
+        },
+        {
+            "year": 2027,
+            "website": "https://www.sigsac.org/ccs/CCS2027/",
+            "cycles": [
+                {
+                    "name": "First Review Cycle",
+                    "dates": [
+                        {
+                            "date": "2027-01-11",
+                            "description": "Mandatory Abstract Submission Deadline"
+                        },
+                        {
+                            "date": "2027-01-15",
+                            "description": "Full Paper Submission Deadline"
+                        },
+                        {
+                            "date": "2027-02-19?",
+                            "description": "Early Rejection Notification"
+                        },
+                        {
+                            "date": "2027-03-15?",
+                            "description": "Rebuttal Period - Start"
+                        },
+                        {
+                            "date": "2027-03-18?",
+                            "description": "Rebuttal Period - End"
+                        },
+                        {
+                            "date": "2027-04-08?",
+                            "description": "Author Notification"
+                        }
+                    ]
+                },
+                {
+                    "name": "Second Review Cycle",
+                    "dates": [
+                        {
+                            "date": "2027-04-12",
+                            "description": "Mandatory Abstract Submission Deadline"
+                        },
+                        {
+                            "date": "2027-04-19",
+                            "description": "Full Paper Submission Deadline"
+                        },
+                        {
+                            "date": "2027-05-24?",
+                            "description": "Early Rejection Notification"
+                        },
+                        {
+                            "date": "2027-06-15?",
+                            "description": "Rebuttal Period - Start"
+                        },
+                        {
+                            "date": "2027-06-18?",
+                            "description": "Rebuttal Period - End"
+                        },
+                        {
+                            "date": "2027-07-08?",
+                            "description": "Author Notification"
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
