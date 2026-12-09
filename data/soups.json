@@ -72,6 +72,37 @@
                     ]
                 }
             ]
+        },
+        {
+            "year": 2027,
+            "website": "https://www.usenix.org/conference/soups2027/",
+            "cycles": [
+                {
+                    "name": "Papers",
+                    "dates": [
+                        {
+                            "date": "2027-02-25",
+                            "description": "Paper Submission Deadline"
+                        },
+                        {
+                            "date": "2027-03-25",
+                            "description": "Early Rejection Notification"
+                        },
+                        {
+                            "date": "2027-04-16",
+                            "description": "Author Response Period - Start"
+                        },
+                        {
+                            "date": "2027-04-23",
+                            "description": "Author Response Period - End"
+                        },
+                        {
+                            "date": "2027-05-11?",
+                            "description": "Author Notification"
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
